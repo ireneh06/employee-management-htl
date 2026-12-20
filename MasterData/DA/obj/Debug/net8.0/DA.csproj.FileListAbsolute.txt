@@ -1,0 +1,15 @@
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\bin\Debug\net8.0\DA.deps.json
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\bin\Debug\net8.0\DA.dll
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\bin\Debug\net8.0\DA.pdb
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\bin\Debug\net8.0\BO.dll
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\bin\Debug\net8.0\BO.pdb
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\obj\Debug\net8.0\DA.csproj.AssemblyReference.cache
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\obj\Debug\net8.0\DA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\obj\Debug\net8.0\DA.AssemblyInfoInputs.cache
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\obj\Debug\net8.0\DA.AssemblyInfo.cs
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\obj\Debug\net8.0\DA.csproj.CoreCompileInputs.cache
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\obj\Debug\net8.0\DA.csproj.Up2Date
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\obj\Debug\net8.0\DA.dll
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\obj\Debug\net8.0\refint\DA.dll
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\obj\Debug\net8.0\DA.pdb
+C:\Users\Irene\OneDrive - HTL Neufelden\Dokumente\HTL 4\SWP\02_OOP\MasterData\MasterData\DA\obj\Debug\net8.0\ref\DA.dll

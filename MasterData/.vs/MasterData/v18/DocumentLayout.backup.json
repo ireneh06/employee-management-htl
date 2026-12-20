@@ -1,0 +1,178 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E91F15C6-9DBB-49F3-9EAE-1113CB074EE7}|WebAPI\\WebAPI.csproj|c:\\htl\\schulunterlagen\\htl 4\\swp\\02_oop\\masterdata\\masterdata\\webapi\\endpoints\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E91F15C6-9DBB-49F3-9EAE-1113CB074EE7}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\endpoints\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E91F15C6-9DBB-49F3-9EAE-1113CB074EE7}|WebAPI\\WebAPI.csproj|c:\\htl\\schulunterlagen\\htl 4\\swp\\02_oop\\masterdata\\masterdata\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E91F15C6-9DBB-49F3-9EAE-1113CB074EE7}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BFC7D2-BEE8-48FA-86B6-BE0F9233DC4B}|FrontEndHttpClient\\FrontEndHttpClient.csproj|c:\\htl\\schulunterlagen\\htl 4\\swp\\02_oop\\masterdata\\masterdata\\frontendhttpclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BFC7D2-BEE8-48FA-86B6-BE0F9233DC4B}|FrontEndHttpClient\\FrontEndHttpClient.csproj|solutionrelative:frontendhttpclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35C8A534-7B12-423B-BFDB-C701A6F42012}|FrontEndConsole\\FrontEndConsole.csproj|c:\\htl\\schulunterlagen\\htl 4\\swp\\02_oop\\masterdata\\masterdata\\frontendconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35C8A534-7B12-423B-BFDB-C701A6F42012}|FrontEndConsole\\FrontEndConsole.csproj|solutionrelative:frontendconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D90FADD7-B3D0-47DE-85AD-5B309188BD5E}|DA\\DA.csproj|c:\\htl\\schulunterlagen\\htl 4\\swp\\02_oop\\masterdata\\masterdata\\da\\masterdatadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D90FADD7-B3D0-47DE-85AD-5B309188BD5E}|DA\\DA.csproj|solutionrelative:da\\masterdatadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0E113B9-3E67-423A-BE30-B60669DD55FE}|BO\\BO.csproj|c:\\htl\\schulunterlagen\\htl 4\\swp\\02_oop\\masterdata\\masterdata\\bo\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0E113B9-3E67-423A-BE30-B60669DD55FE}|BO\\BO.csproj|solutionrelative:bo\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B45299D-1406-4551-9315-E84D9C7DFB38}|BL\\BL.csproj|c:\\htl\\schulunterlagen\\htl 4\\swp\\02_oop\\masterdata\\masterdata\\bl\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B45299D-1406-4551-9315-E84D9C7DFB38}|BL\\BL.csproj|solutionrelative:bl\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B45299D-1406-4551-9315-E84D9C7DFB38}|BL\\BL.csproj|c:\\htl\\schulunterlagen\\htl 4\\swp\\02_oop\\masterdata\\masterdata\\bl\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B45299D-1406-4551-9315-E84D9C7DFB38}|BL\\BL.csproj|solutionrelative:bl\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\FrontEndHttpClient\\Program.cs",
+              "RelativeDocumentMoniker": "FrontEndHttpClient\\Program.cs",
+              "ToolTip": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\FrontEndHttpClient\\Program.cs",
+              "RelativeToolTip": "FrontEndHttpClient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:02:50.203Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\FrontEndConsole\\Program.cs",
+              "RelativeDocumentMoniker": "FrontEndConsole\\Program.cs",
+              "ToolTip": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\FrontEndConsole\\Program.cs",
+              "RelativeToolTip": "FrontEndConsole\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:02:34.247Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MasterDataDbContext.cs",
+              "DocumentMoniker": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\DA\\MasterDataDbContext.cs",
+              "RelativeDocumentMoniker": "DA\\MasterDataDbContext.cs",
+              "ToolTip": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\DA\\MasterDataDbContext.cs",
+              "RelativeToolTip": "DA\\MasterDataDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:02:24.904Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\BL\\IRepository.cs",
+              "RelativeDocumentMoniker": "BL\\IRepository.cs",
+              "ToolTip": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\BL\\IRepository.cs",
+              "RelativeToolTip": "BL\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:01:55.748Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\BO\\Employee.cs",
+              "RelativeDocumentMoniker": "BO\\Employee.cs",
+              "ToolTip": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\BO\\Employee.cs",
+              "RelativeToolTip": "BO\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:01:40.662Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\BL\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "BL\\EmployeeRepository.cs",
+              "ToolTip": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\BL\\EmployeeRepository.cs",
+              "RelativeToolTip": "BL\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:00:59.502Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Program.cs",
+              "ToolTip": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\WebAPI\\Program.cs",
+              "RelativeToolTip": "WebAPI\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAABQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:00:59.519Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employees.cs",
+              "DocumentMoniker": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\WebAPI\\Endpoints\\Employees.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Endpoints\\Employees.cs",
+              "ToolTip": "C:\\HTL\\Schulunterlagen\\HTL 4\\SWP\\02_OOP\\MasterData\\MasterData\\WebAPI\\Endpoints\\Employees.cs",
+              "RelativeToolTip": "WebAPI\\Endpoints\\Employees.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:00:59.523Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
